@@ -11,14 +11,14 @@
       "url": "https://github.com/work-ethanhuh"
     },
     {
-      "id": "linkedin",
-      "name": "LinkedIn",
-      "url": ""
+      "id": "jobkorea",
+      "name": "잡코리아",
+      "url": "https://www.jobkorea.co.kr/"
     },
     {
-      "id": "recruitment",
-      "name": "채용 플랫폼 프로필",
-      "url": ""
+      "id": "saramin",
+      "name": "사람인",
+      "url": "https://www.saramin.co.kr/"
     }
   ]
 }

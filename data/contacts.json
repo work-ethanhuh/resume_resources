@@ -1,0 +1,24 @@
+{
+  "kakaoTalk": {
+    "id": "ethanhuh",
+    "qrCodePath": "images/kakao-qr.png"
+  },
+  "email": "work.hethan@gmail.com",
+  "links": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "url": "https://github.com/work-ethanhuh"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "url": ""
+    },
+    {
+      "id": "recruitment",
+      "name": "채용 플랫폼 프로필",
+      "url": ""
+    }
+  ]
+}

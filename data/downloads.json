@@ -1,0 +1,85 @@
+[
+  {
+    "id": "portfolio",
+    "title": "PORTFOLIO",
+    "items": [
+      {
+        "id": "personal-portfolio",
+        "name": "개인 포트폴리오",
+        "icon": "collection",
+        "format": "PDF Document",
+        "path": "documents/portfolio/personal-portfolio.pdf",
+        "size": "-",
+        "description": "주요 실무 프로젝트 및 개발 경력 포트폴리오"
+      }
+    ]
+  },
+  {
+    "id": "harness",
+    "title": "HARNESS LAB",
+    "items": [
+      {
+        "id": "flutter-lab",
+        "name": "Flutter Harness Lab",
+        "icon": "phone",
+        "format": "PDF",
+        "size": "-",
+        "description": "AI 기반 개발 하네스를 적용한 Flutter 애플리케이션 구축 사례"
+      },
+      {
+        "id": "nestjs-lab",
+        "name": "NestJS Harness Lab",
+        "icon": "server",
+        "format": "PDF",
+        "size": "-",
+        "description": "AI 기반 개발 하네스를 적용한 NestJS 백엔드 구축 사례"
+      },
+      {
+        "id": "system-design-docs",
+        "name": "System Design Documents",
+        "icon": "diagram",
+        "format": "PDF",
+        "size": "-",
+        "description": "시스템 구조, 주요 기능, 데이터 흐름 및 연동 설계 문서"
+      },
+      {
+        "id": "architecture-docs",
+        "name": "Architecture Documents",
+        "icon": "layers",
+        "format": "PDF",
+        "size": "-",
+        "description": "프로젝트 아키텍처 및 구조 설계 문서"
+      },
+      {
+        "id": "engineering-docs",
+        "name": "Engineering Documentation",
+        "icon": "code",
+        "format": "Markdown / ZIP",
+        "size": "-",
+        "description": "하네스 엔지니어링 기반 개발 지침 및 작업 프로세스 문서"
+      }
+    ]
+  },
+  {
+    "id": "templates",
+    "title": "DOCUMENTS & TEMPLATES",
+    "items": [
+      {
+        "id": "contract",
+        "name": "프리랜서 계약서 양식",
+        "icon": "document",
+        "format": "DOCX / PDF",
+        "size": "-",
+        "description": "소프트웨어 개발 용역 계약서 양식"
+      },
+      {
+        "id": "review",
+        "name": "아키텍처 리뷰 체크리스트",
+        "icon": "checklist",
+        "format": "PDF",
+        "size": "-",
+        "description": "프로젝트 아키텍처 검토 및 점검 체크리스트"
+      }
+    ]
+  }
+]

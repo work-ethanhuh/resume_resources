@@ -1,0 +1,87 @@
+{
+  "name": "Ethan Huh",
+  "title": "SOFTWARE ENGINEER.",
+  "description": "모바일 애플리케이션 중심의 소프트웨어 개발자",
+  "specialties": [
+    "Mobile",
+    "System Design",
+    "AI Engineering"
+  ],
+  "experienceYears": "10+ YEARS",
+  "skills": [
+    {
+      "id": "mobile",
+      "name": "모바일 애플리케이션 핵심 전문성",
+      "skills": [
+        "Flutter",
+        "Dart",
+        "Android",
+        "iOS",
+        "Mobile Application Development",
+        "Cross-platform Development"
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "시스템 아키텍처 및 AI 기반 엔지니어링",
+      "skills": [
+        "AI-Assisted Software Engineering",
+        "Harness Engineering",
+        "System Design",
+        "Software Architecture"
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "백엔드 개발",
+      "skills": [
+        "NestJS",
+        "Spring Boot",
+        "Flask",
+        "TypeScript",
+        "Java",
+        "Python"
+      ]
+    },
+    {
+      "id": "web",
+      "name": "웹 프론트엔드",
+      "skills": [
+        "Next.js",
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "technical-experience",
+      "name": "기술 활용 경험",
+      "skills": [
+        "C",
+        "C++",
+        "MFC",
+        "WDM",
+        "Windows",
+        "macOS",
+        "OpenCV",
+        "PHP",
+        "MariaDB",
+        "Spring Data JDBC",
+        "REST API",
+        "JWT",
+        "Docker",
+        "AWS",
+        "Git",
+        "GitHub Actions",
+        "CI/CD",
+        "Fastlane",
+        "Riverpod",
+        "Dio",
+        "Retrofit",
+        "Tailwind CSS",
+        "XML",
+        "Flash",
+        "Google API"
+      ]
+    }
+  ]
+}

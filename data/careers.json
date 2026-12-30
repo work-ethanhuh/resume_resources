@@ -1,0 +1,451 @@
+[
+  {
+    "id": "t-five-online",
+    "company": "티파이브온라인",
+    "startDate": "2025.08",
+    "endDate": "2025.10",
+    "employmentType": "프리랜서",
+    "skills": [],
+    "projects": [
+      {
+        "id": "weather-closet",
+        "name": "날씨돌(날씨옷장)",
+        "client": "헥토이노베이션",
+        "startDate": "2025.08",
+        "endDate": "2025.10",
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Android",
+          "iOS"
+        ]
+      }
+    ],
+    "duties": []
+  },
+  {
+    "id": "keyins",
+    "company": "키인즈",
+    "startDate": "2024.05",
+    "endDate": "2025.01",
+    "employmentType": "프리랜서",
+    "skills": [],
+    "projects": [
+      {
+        "id": "freight-driver",
+        "name": "화물잇고-차주앱",
+        "client": "LG U+",
+        "startDate": "2024.05",
+        "endDate": "2024.09",
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "id": "chocotoon-admin",
+        "name": "초코툰 관리자 웹",
+        "client": "미래엔",
+        "startDate": "2024.10",
+        "endDate": "2025.01",
+        "skills": [
+          "Next.js",
+          "React"
+        ]
+      }
+    ],
+    "duties": []
+  },
+  {
+    "id": "whois-system",
+    "company": "후이즈시스템",
+    "startDate": "2023.05",
+    "endDate": "2024.01",
+    "department": "솔루션 개발팀",
+    "position": "팀장",
+    "skills": [
+      "Spring Data JDBC",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "id": "g2-design",
+        "name": "G2Works / G2Talk 전체 시스템 설계",
+        "skills": []
+      },
+      {
+        "id": "g2works",
+        "name": "G2Works (그룹웨어)",
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "id": "g2talk",
+        "name": "G2Talk (메신저)",
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Android",
+          "iOS",
+          "Windows",
+          "macOS"
+        ]
+      },
+      {
+        "id": "g2-api",
+        "name": "G2Works / G2Talk API 개발",
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "REST API"
+        ]
+      }
+    ],
+    "duties": [],
+    "leavingReason": "임금 체불로 퇴사"
+  },
+  {
+    "id": "tdi",
+    "company": "TDI",
+    "startDate": "2022.10",
+    "endDate": "2023.02",
+    "employmentType": "프리랜서",
+    "skills": [
+      "Fastlane"
+    ],
+    "projects": [
+      {
+        "id": "noonting",
+        "name": "눈팅 — 여성 커뮤니티 앱",
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Android",
+          "iOS"
+        ]
+      }
+    ],
+    "duties": []
+  },
+  {
+    "id": "upto",
+    "company": "UpTo",
+    "startDate": "2021.03",
+    "endDate": "2022.10",
+    "position": "개발총괄",
+    "skills": [],
+    "projects": [
+      {
+        "id": "b2b-app",
+        "name": "B2B 기업 홍보 및 연결 앱 개발",
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "id": "api-server",
+        "name": "API 서버 개발",
+        "skills": [
+          "Python",
+          "Flask",
+          "MariaDB",
+          "REST API"
+        ]
+      }
+    ],
+    "duties": []
+  },
+  {
+    "id": "panaxtos",
+    "company": "파낙토스",
+    "startDate": "2020.07",
+    "endDate": "2021.02",
+    "department": "S/W팀",
+    "position": "과장",
+    "skills": [],
+    "projects": [
+      {
+        "id": "panaxtos-manager",
+        "name": "Panaxtos Manager 블루투스 뇌파 수신 앱 개발",
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "id": "internal-cpp",
+        "name": "사내 C++ 프로그램 개발 및 유지보수",
+        "skills": [
+          "C++"
+        ]
+      }
+    ],
+    "duties": [],
+    "leavingReason": "임금 체불로 퇴사 (퇴사 2년 만에 수령)"
+  },
+  {
+    "id": "castflip",
+    "company": "Castflip",
+    "startDate": "2019.03",
+    "endDate": "2020.03",
+    "department": "개발전담",
+    "position": "팀장",
+    "skills": [
+      "PHP",
+      "MariaDB",
+      "AWS"
+    ],
+    "projects": [
+      {
+        "id": "pet-supplements",
+        "name": "건반 — 동물 영양제 비교 및 합산 서비스 초기 모델 앱 개발",
+        "skills": [
+          "Android"
+        ]
+      },
+      {
+        "id": "pet-shop",
+        "name": "동물용품 종합 쇼핑몰 기획",
+        "skills": []
+      }
+    ],
+    "duties": [],
+    "leavingReason": "임금 체불로 퇴사"
+  },
+  {
+    "id": "arad-networks",
+    "company": "아라드네트웍스",
+    "startDate": "2017.07",
+    "endDate": "2019.01",
+    "department": "연구소",
+    "position": "선임연구원",
+    "skills": [
+      "C",
+      "C++"
+    ],
+    "projects": [
+      {
+        "id": "network-agent",
+        "name": "Windows 네트워크 에이전트 개발",
+        "skills": [
+          "MFC"
+        ]
+      },
+      {
+        "id": "kernel-driver",
+        "name": "네트워크 커널 드라이버 개발",
+        "skills": [
+          "WDM"
+        ]
+      },
+      {
+        "id": "business-strategy",
+        "name": "사업기획 및 전략 업무",
+        "skills": [],
+        "duties": [
+          {
+            "id": "strategy-details",
+            "title": "세부 항목",
+            "items": [
+              "자율협력주행 데이터 활용 공모전 기획 및 구조 설계",
+              "벤처나라 제품 등록 (SPN 솔루션)",
+              "NET/NEP 인증 (SPN 솔루션)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "government-projects",
+        "name": "정부 과제 관리 업무",
+        "skills": [],
+        "duties": [
+          {
+            "id": "government-project-details",
+            "title": "세부 항목",
+            "items": [
+              "차세대 무선 CCTV용 IoT 보안 플랫폼 개발",
+              "안전한 산업용 네트워크 인프라를 위한 소프트웨어 정의 기반 IoT 네트워크 보안(SD-IoT Network Security) 시스템 개발",
+              "안전한 공동주택 스마트홈 네트워크를 위한 세대 간 사이버 경계벽 기술",
+              "안전한 스마트도시를 위한 사이버 경계벽 IoT 보안 플랫폼 기술 개발",
+              "초대규모(Massive) 실시간 IoT 인프라 및 네트워크 기술 개발"
+            ]
+          }
+        ]
+      }
+    ],
+    "duties": [],
+    "awards": [
+      {
+        "id": "driving-award",
+        "title": "자율협력주행 데이터 활용 공모전 최우수상"
+      }
+    ]
+  },
+  {
+    "id": "freelance",
+    "company": "개인외주",
+    "startDate": "2017.04",
+    "endDate": "2017.07",
+    "employmentType": "프리랜서",
+    "skills": [
+      "C++",
+      "MariaDB"
+    ],
+    "projects": [
+      {
+        "id": "serial-manager",
+        "name": "시리얼 키 관리 Windows 프로그램 개발",
+        "skills": []
+      },
+      {
+        "id": "serial-approval",
+        "name": "클라이언트 시리얼 승인 모듈 개발",
+        "skills": []
+      }
+    ],
+    "duties": []
+  },
+  {
+    "id": "bogonet",
+    "company": "보고넷",
+    "startDate": "2017.01",
+    "endDate": "2017.03",
+    "employmentType": "프리랜서",
+    "skills": [],
+    "projects": [
+      {
+        "id": "sewer-inspection",
+        "name": "하수도 누수 점검 솔루션 프로그램 개발",
+        "client": "수자원인력공사",
+        "skills": [
+          "C++",
+          "OpenCV",
+          "Google API"
+        ]
+      }
+    ],
+    "duties": []
+  },
+  {
+    "id": "chungho-comnet",
+    "company": "청호컴넷",
+    "startDate": "2014.04",
+    "endDate": "2015.09",
+    "department": "Core S/W 개발",
+    "position": "주임연구원",
+    "skills": [
+      "C",
+      "C++",
+      "MFC"
+    ],
+    "projects": [
+      {
+        "id": "device-control",
+        "name": "사내 모델별 디바이스 제어 프로그램 개발",
+        "skills": [],
+        "duties": [
+          {
+            "id": "device-models",
+            "title": "세부 항목",
+            "items": [
+              "이란향 VDA",
+              "Intermac (Barcode)",
+              "호주향 OCX 플랫폼",
+              "TIT_DIP (Card Reader)",
+              "HANMEGA EPP (PIN Pad)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "integrated-sp",
+        "name": "통합 SP 프로젝트",
+        "skills": [],
+        "duties": [
+          {
+            "id": "sp-devices",
+            "title": "세부 항목",
+            "items": [
+              "ZT598M (PIN Pad)",
+              "러시아향 VDA",
+              "ZT588F (PIN Pad)",
+              "EATON 5P-580 (UPS)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "integrated-ap",
+        "name": "통합 AP 프로젝트",
+        "skills": [],
+        "duties": [
+          {
+            "id": "ap-devices",
+            "title": "세부 항목",
+            "items": [
+              "신협용 EPP (PIN Pad)"
+            ]
+          }
+        ]
+      }
+    ],
+    "duties": []
+  },
+  {
+    "id": "kisan-electronics",
+    "company": "기산전자",
+    "startDate": "2012.08",
+    "endDate": "2014.04",
+    "department": "인식 개발팀",
+    "position": "주임연구원",
+    "skills": [],
+    "projects": [
+      {
+        "id": "recognition",
+        "name": "인식 알고리즘 및 국가별 프로그램 개발",
+        "skills": [
+          "C"
+        ],
+        "duties": [
+          {
+            "id": "recognition-models",
+            "title": "세부 항목",
+            "items": [
+              "Newton",
+              "Newton Plus",
+              "K-500"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "overseas-support",
+        "name": "해외 기술 지원 업무",
+        "skills": [],
+        "duties": [
+          {
+            "id": "support-details",
+            "title": "세부 항목",
+            "items": [
+              "해외 중앙은행 기기 입찰 성능 시현",
+              "바이어 엔지니어 교육",
+              "담당 지역: 파리, 벨기에, 쿠웨이트"
+            ]
+          }
+        ]
+      }
+    ],
+    "duties": []
+  }
+]

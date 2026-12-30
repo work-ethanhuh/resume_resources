@@ -8,9 +8,9 @@
         "name": "개인 포트폴리오",
         "icon": "collection",
         "format": "PDF Document",
-        "path": "documents/portfolio/personal-portfolio.pdf",
+        "path": "documents/portfolio/EthanHuh-portfolio.pdf",
         "size": "-",
-        "description": "주요 실무 프로젝트 및 개발 경력 포트폴리오"
+        "description": "실무 프로젝트 및 개발 경력 포트폴리오"
       }
     ]
   },

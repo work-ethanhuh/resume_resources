@@ -56,7 +56,7 @@ resume_resources/
 
 ## 배포 정책
 
-GitHub Actions로 Primary 배포를 구성한다. Fallback 및 Next.js 연동은 후속 작업이다.
+GitHub Actions로 Primary 배포 후 Fallback 동기화를 요청한다. Next.js 조회 연동은 후속 작업이다.
 
 - Primary: GitHub Pages.
 - Fallback: 서브 Ubuntu의 독립 데이터 저장소.
@@ -66,7 +66,11 @@ GitHub Actions로 Primary 배포를 구성한다. Fallback 및 Next.js 연동은
 - Next.js는 Primary를 우선 조회하고 실패 시 Fallback을 사용하도록 연동한다.
 - 데이터 변경만으로 Next.js 재빌드 또는 컨테이너 재시작이 필요하지 않도록 설계한다.
 
-배포 순서, 버전 일치, 검증 방식, 캐싱 및 장애 대응의 세부 정책은 후속 작업에서 확정한다.
+### Fallback 동기화
+
+- 자동 및 수동 배포 모두 main에서만 실행한다. 가공된 공개 리소스를 한 번 더 ZIP으로 묶어 현재 배포에만 `sync/resources-<sha256>.zip`으로 게시한다. 압축 파일도 공개되므로 숨김 파일을 포함해 비공개 자료를 두지 않는다.
+- Pages 배포 성공 후 `RESUME_DISPATCH_TOKEN`으로 대상 저장소의 동기화 워크플로를 호출한다. 입력은 원본 커밋 SHA와 ZIP의 SHA-256이다. 호출 성공과 동기화 완료는 별도로 확인한다.
+- 수신 측은 공개 ZIP 다운로드 및 해시 검증 실패 시 15초 간격으로 최대 5회 재시도한다. 교체 직전 main 최신 커밋과 다르거나 검증에 실패하면 기존 데이터를 유지한다.
 
 ## 배포용 리소스 가공
 
@@ -74,7 +78,7 @@ GitHub Actions로 Primary 배포를 구성한다. Fallback 및 Next.js 연동은
 - JSON 5개 문법 및 최상위 타입, QR 경로, 등록된 첨부파일 존재 여부를 검증한다. 전체 필드 스키마 검증은 후속 작업이다.
 - 원본 downloads.json의 size는 "-"로 관리한다. 배포본에서만 실제 파일 크기를 계산한다. 1024 기준 B, KB, MB, GB를 사용하며 B 이외는 소수점 두 자리로 표시한다.
 - path가 없으면 size는 "-"로 유지하고, 등록된 경로에 파일이 없으면 배포를 중단한다.
-- data/와 images/, documents/만 배포한다. 해당 디렉터리에는 공개용 파일만 둔다.
+- data/와 images/, documents/의 가공 결과 및 위 동기화용 ZIP을 배포한다.
 - 원본 JSON을 수정하거나 자동 커밋하지 않는다.
 - GitHub Pages Settings에서 Source를 GitHub Actions로 설정한다.
 - 로컬 실행은 선택 사항이다: `python scripts/prepare_resources.py --output <새 출력 디렉터리>`. 출력은 저장소 외부를 권장한다.

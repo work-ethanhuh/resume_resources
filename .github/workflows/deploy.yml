@@ -14,12 +14,29 @@ concurrency:
 
 jobs:
   prepare:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    outputs:
+      sha256: ${{ steps.bundle.outputs.sha256 }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - name: Validate and prepare resources
         run: python3 scripts/prepare_resources.py --output "$RUNNER_TEMP/resume-pages"
+      - name: Package the prepared Pages resources
+        id: bundle
+        working-directory: ${{ runner.temp }}/resume-pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir sync
+          paths=(data images)
+          if [[ -d documents ]]; then paths+=(documents); fi
+          python3 -m zipfile -c sync/resources.zip "${paths[@]}"
+          digest=$(sha256sum sync/resources.zip)
+          digest=${digest%% *}
+          mv sync/resources.zip "sync/resources-$digest.zip"
+          echo "sha256=$digest" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/resume-pages
@@ -36,3 +53,15 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+  dispatch-fallback:
+    needs: [prepare, deploy]
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Request fallback sync after Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.RESUME_DISPATCH_TOKEN }}
+          DIGEST: ${{ needs.prepare.outputs.sha256 }}
+        run: |
+          gh api --method POST repos/work-ethanhuh/nextjs_resume/actions/workflows/sync-resources.yml/dispatches \
+            -f ref=main -f "inputs[source_sha]=$GITHUB_SHA" -f "inputs[sha256]=$DIGEST"
